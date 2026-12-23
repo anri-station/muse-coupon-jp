@@ -1,0 +1,10 @@
+[Unit]
+Description=Run coupon check daily at 16:00 JST
+
+[Timer]
+OnCalendar=*-*-* 16:00:00 Asia/Tokyo
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

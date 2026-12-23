@@ -1,0 +1,15 @@
+[Unit]
+Description=Coupon check (collect and score restaurant/convenience-store coupons)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# 配置先に合わせて書き換えてください
+WorkingDirectory=/opt/coupon-check
+ExecStart=/usr/bin/python3 /opt/coupon-check/coupon_check.py
+Nice=10
+IOSchedulingClass=idle
+CPUQuota=50%
+MemoryMax=256M
+TimeoutStartSec=5min
