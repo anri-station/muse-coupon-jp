@@ -115,8 +115,8 @@
   "(サイゼリヤ OR ガスト OR すかいらーく OR から好し OR CoCo壱番屋 OR 天丼てんや) (クーポン OR 半額 OR 割引 OR 無料)"
  ],
  "lookback_days": 3,
- "max_notify": 3,
- "notify_threshold": 55,
+ "max_notify": 5,
+ "notify_threshold": 45,
  "prtimes_company_ids": [
   {
    "company_id": 17486,
